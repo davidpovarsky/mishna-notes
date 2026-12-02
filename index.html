@@ -437,7 +437,7 @@ function trackSefariaSourceOpening(query) {
 // פונקציה לתיעוד סגירת המקור ועדכון היסטוריה
 function trackSefariaSourceClosing() {
     if (currentOpenSource.query && currentOpenSource.openTime) {
-        const timeOpenedSeconds = Math.floor((Date.now() - currentOpenSource.openTime) / 10);
+        const timeOpenedSeconds = Math.floor((Date.now() - currentOpenSource.openTime) / 1000);
         saveToSearchHistory(currentOpenSource.query, timeOpenedSeconds);
         currentOpenSource = { query: null, openTime: null };
     }
