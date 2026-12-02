@@ -46,3 +46,10 @@ Example:
 ## Archive
 
 Older completed/superseded items that still have historical value.
+
+## SOURCE-04 — search history timing
+
+- [x] Corrected the millisecond-to-second conversion used by the documented ten-second history gate. Existing stored records, capacity and display limit are preserved.
+- [x] Added focused offline checks against the actual source functions, including 100 ms, 9999 ms and 10000 ms visits and untouched historical records.
+- Discovery: the reviewed browser entrypoint is the inline script in `index.html`; the deployment role of the separate `script.js` and JSON fixtures has not been established by this repair. Preserve them pending a consumer trace.
+- [ ] Keep provider credentials/configuration and live browser acceptance with the security/integration owners. This isolated timing repair does not rotate or validate any credential.
